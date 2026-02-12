@@ -1,0 +1,92 @@
+[
+  {
+    "n": "Polietileno",
+    "f": "(C₂H₄)n",
+    "e": ["Carbono", "Hidrogeno"],
+    "u": "Bolsas, botellas y empaques plásticos."
+  },
+  {
+    "n": "Caucho Sintético",
+    "f": "C₄H₆",
+    "e": ["Carbono", "Hidrogeno"],
+    "u": "Neumáticos y aislantes."
+  },
+  {
+    "n": "Fertilizantes Urea",
+    "f": "CH₄N₂O",
+    "e": ["Carbono", "Hidrogeno", "Nitrogeno", "Oxigeno"],
+    "u": "Nutrición de cultivos agrícolas."
+  },
+  {
+    "n": "Detergentes",
+    "f": "C₁₈H₂₉NaO₃S",
+    "e": ["Carbono", "Azufre", "Sodio", "Oxigeno"],
+    "u": "Limpieza doméstica e industrial."
+  },
+  {
+    "n": "Fibras de Poliéster",
+    "f": "(C₁₀H₈O₄)n",
+    "e": ["Carbono", "Hidrogeno", "Oxigeno"],
+    "u": "Industria textil y ropa."
+  },
+  {
+    "n": "Aditivos para Combustibles",
+    "f": "Varía según el aditivo",
+    "e": ["Carbono", "Hidrogeno", "Oxigeno", "Nitrógeno", "Azufre"],
+    "u": "Mejora el rendimiento y la eficiencia de los combustibles."
+  },
+  {
+    "n": "Aspirina (AAS)",
+    "f": "C₉H₈O₄",
+    "e": ["Carbono", "Hidrogeno", "Oxigeno"],
+    "u": "Analgésico sintetizado a partir de benceno derivado del petróleo."
+  },
+  {
+    "n": "Pinturas Acrílicas",
+    "f": "C₅H₈O₂",
+    "e": ["Carbono", "Hidrogeno", "Oxigeno"],
+    "u": "Resinas plásticas para recubrimientos y acabados artísticos."
+  },
+  {
+    "n": "Nylon 6,6",
+    "f": "C₁₂H₂₂N₂O₂",
+    "e": ["Carbono", "Hidrogeno", "Nitrogeno", "Oxigeno"],
+    "u": "Fibras de alta resistencia para cuerdas, paracaídas y engranajes."
+  },
+  {
+    "n": "Parafina",
+    "f": "CnH₂n+₂",
+    "e": ["Carbono", "Hidrogeno"],
+    "u": "Velas, recubrimientos de cera para alimentos y cosméticos."
+  },
+  {
+    "n": "PVC",
+    "f": "(C₂H₃Cl)n",
+    "e": ["Carbono", "Hidrogeno", "Cloro"],
+    "u": "Tuberías de construcción, cables y perfiles de ventanas."
+  },
+  {
+    "n": "Asfalto",
+    "f": "Mezcla Compleja",
+    "e": ["Carbono", "Hidrogeno", "Azufre"],
+    "u": "Pavimentación de carreteras e impermeabilización de techos."
+  },
+  {
+    "n": "Vaselina",
+    "f": "C₂₅H₅₂",
+    "e": ["Carbono", "Hidrogeno"],
+    "u": "Base para ungüentos, cremas y cuidado personal."
+  },
+  {
+    "n": "Poliuretano",
+    "f": "C₂₅H₄₂N₂O₆",
+    "e": ["Carbono", "Hidrogeno", "Nitrogeno", "Oxigeno"],
+    "u": "Espumas para colchones, aislantes térmicos y suelas de zapatos."
+  },
+  {
+    "n": "Metanol",
+    "f": "CH₃OH",
+    "e": ["Carbono", "Hidrogeno", "Oxigeno"],
+    "u": "Anticongelante, solvente y materia prima para formaldehído."
+  }
+]

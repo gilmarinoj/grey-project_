@@ -1,0 +1,441 @@
+:root {
+  --primary: #2c3e50;
+  --accent: #3498db;
+  --metal-bg: #fff3e0;
+  --metal-border: #ff9800;
+  --nonmetal-bg: #e8f5e9;
+  --nonmetal-border: #4caf50;
+  --metalloid-bg: #f3e5f5;
+  --metalloid-border: #9c27b0;
+  --bg-body: #f8f9fa;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: var(--bg-body);
+  margin: 0;
+  padding: 20px;
+}
+
+/* Sistema de Pestañas */
+.main-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+.tabs {
+  display: flex;
+  background: #edeff1;
+  border-bottom: 2px solid #dfe3e6;
+}
+.tab-btn {
+  flex: 1;
+  padding: 20px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #666;
+  transition: 0.3s;
+}
+.tab-btn.active {
+  background: white;
+  color: var(--accent);
+  border-top: 5px solid var(--accent);
+  margin-top: -5px;
+}
+.tab-content {
+  display: none;
+  padding: 30px;
+}
+.tab-content.active {
+  display: block;
+  animation: fadeIn 0.4s;
+}
+
+/* Filtros */
+.filter-zone {
+  text-align: center;
+  margin-bottom: 25px;
+  padding: 15px;
+  background: #fdfdfd;
+  border-radius: 10px;
+}
+.filter-btn {
+  padding: 10px 25px;
+  border: 2px solid #ddd;
+  background: white;
+  cursor: pointer;
+  border-radius: 30px;
+  margin: 5px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+.filter-btn:hover {
+  border-color: var(--accent);
+}
+.filter-btn.active {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+/* Grid de la Tabla */
+.periodic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+}
+.element-card {
+  border-radius: 10px;
+  padding: 15px;
+  border-bottom: 6px solid #999;
+  background: #fff;
+  transition: 0.3s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+.element-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.cat-metal {
+  background-color: #fadbd8;
+  border: 2px solid #e74c3c;
+}
+.cat-nonmetal {
+  background-color: #d1f2eb;
+  border: 2px solid #1abc9c;
+}
+.cat-metaloide {
+  background-color: #fef9e7;
+  border: 2px solid #f1c40f;
+}
+
+.at-num {
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #555;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+.at-atomic_mass {
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #555;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.symbol {
+  font-size: 2.5rem;
+  font-weight: 900;
+  display: block;
+  text-align: center;
+  margin: 10px 0;
+  color: #222;
+}
+.el-name {
+  font-weight: bold;
+  text-align: center;
+  display: block;
+  font-size: 1rem;
+}
+.el-info {
+  font-size: 0.75rem;
+  color: #666;
+  margin-top: 8px;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  padding-top: 5px;
+}
+.el-info b {
+  color: #333;
+}
+
+/* Tabla Petroquímica */
+.petro-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.petro-table th {
+  background: var(--primary);
+  color: white;
+  padding: 18px;
+  text-align: left;
+}
+.petro-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+.comp-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  background: #e9ecef;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  margin: 2px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.element {
+  width: 160px;
+  height: 200px;
+  background: rgba(0, 150, 200, 0.85) !important; /* color visible fuerte */
+  border: 2px solid #00ffff;
+  border-radius: 12px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 15px;
+  box-sizing: border-box;
+  opacity: 1 !important;
+  transform-style: preserve-3d;
+}
+
+.element .number {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.element .symbol {
+  font-size: 4rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.element .name {
+  font-size: 1.4rem;
+  margin-top: 8px;
+}
+
+/* Estilos para las tarjetas en la vista 3D */
+.element-3d {
+  width: 120px;
+  height: 160px;
+  box-shadow: 0px 0px 12px rgba(0, 255, 255, 0.5);
+  border: 1px solid rgba(127, 255, 255, 0.25);
+  text-align: center;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 10px;
+  box-sizing: border-box;
+  color: white;
+  pointer-events: auto !important;
+  transition:
+    opacity 0.6s ease,
+    filter 0.6s ease;
+  backface-visibility: hidden;
+}
+
+.element-3d:hover {
+  box-shadow: 0px 0px 20px rgba(0, 255, 255, 1);
+  border: 1px solid rgba(127, 255, 255, 0.75);
+  transform: scale(1.1);
+}
+
+.element-3d .number {
+  position: absolute;
+  top: 20px;
+  left: 20px; /* Movido a la izquierda */
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.element-3d .weight {
+  position: absolute;
+  top: 20px;
+  right: 20px; /* Agregado a la derecha */
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.element-3d .symbol {
+  position: absolute;
+  top: 40px;
+  left: 0px;
+  right: 0px;
+  font-size: 60px;
+  font-weight: bold;
+  color: rgba(255, 255, 255, 0.75);
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.95);
+}
+
+.element-3d .valence {
+  position: absolute;
+  bottom: 5px; /* Justo debajo del nombre */
+  left: 0px;
+  right: 0px;
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.6);
+  font-style: italic;
+}
+
+.element-3d .name {
+  position: absolute;
+  bottom: 20px;
+  left: 0px;
+  right: 0px;
+  font-size: 12px;
+  font-weight: bold;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+#tab-3d.active {
+  display: block !important; /* Asegura que se muestre */
+}
+
+#container-3d {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  min-height: 600px; /* Evita que colapse al cambiar de pestaña */
+}
+
+#container-3d canvas,
+#container-3d > div {
+  pointer-events: auto !important; /* Permite interacción con elementos superpuestos */
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999999 !important; /* Por encima de Three.js */
+  pointer-events: auto !important;
+  backdrop-filter: blur(5px);
+}
+
+.modal-content {
+  background: #1a1a1a;
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 400px;
+  position: relative;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #888;
+}
+
+.close-button:hover {
+  color: white;
+}
+
+.big-symbol {
+  font-size: 80px;
+  font-weight: bold;
+  text-align: center;
+  margin: 20px 0;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+.modal-header h2 {
+  margin: 0;
+  color: #fff;
+}
+.details p {
+  margin: 10px 0;
+  border-bottom: 1px solid #333;
+  padding-bottom: 5px;
+}
+
+/* Colores dinámicos en la modal según categoría */
+.modal-content.cat-metal {
+  border-color: #007f7f;
+}
+.modal-content.cat-nonmetal {
+  border-color: #196419;
+}
+.modal-content.cat-metaloide {
+  border-color: #7f6400;
+}
+
+/* Contenedor principal de búsqueda */
+.search-container {
+  position: relative;
+  z-index: 100;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 500px;
+  padding: 0 15px;
+  display: flex;
+  justify-content: center;
+}
+
+/* El input de búsqueda */
+#element-search {
+  width: 100%;
+  padding: 12px 20px;
+  font-size: 1rem;
+  color: #000000;
+  background: rgba(255, 255, 255, 0.1); /* Fondo translúcido */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 30px; /* Bordes redondeados modernos */
+  backdrop-filter: blur(10px); /* Efecto de desenfoque de fondo */
+  outline: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+/* Efecto al hacer clic o escribir (Focus) */
+#element-search:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(0, 0, 0, 0.5); /* Color cian/neón */
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+  width: 105%; /* Pequeña expansión visual */
+}
+
+/* Estilo del placeholder (texto de sugerencia) */
+#element-search::placeholder {
+  color: rgba(0, 0, 0, 0.5);
+  font-style: italic;
+}
+
+/* Adaptación para móviles */
+@media (max-width: 600px) {
+  #element-search:focus {
+    width: 100%;
+  }
+}

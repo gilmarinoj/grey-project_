@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+    <title>Sistema Petroquimica 2do Semestre</title>
+</head>
+<body>
+
+<header style="text-align:center; padding: 20px;">
+    <h1 style="margin:0; color: var(--primary);">Panel Científico de Elementos</h1>
+    <p style="color: #777;">Datos integrados del sistema periódico y derivados petroquímicos</p>
+</header>
+
+<div class="main-container">
+    <div class="tabs">
+        <button class="tab-btn active" onclick="showTab('tab-elements', this)">TABLA PERIÓDICA</button>
+        <button class="tab-btn" onclick="showTab('tab-petro', this)">PRODUCTOS PETROQUÍMICOS</button>
+        <button class="tab-btn" onclick="showTab('tab-3d', this)">VISTA 3D</button>
+    </div>
+
+    <div class="search-container" style="margin: 15px auto; width: 95%; margin-top: 1rem;">
+        <input type="text" id="element-search" placeholder="Buscar elemento (ej: Oro, Au, 79)..." oninput="handleSearch(this.value)">
+    </div>
+
+    <div id="tab-elements" class="tab-content active">
+        <div class="filter-zone">
+            <span>Clasificación: </span>
+            <button class="filter-btn active" onclick="applyFilter('all', this)">Todos</button>
+            <button class="filter-btn" onclick="applyFilter('metal', this)">Metales</button>
+            <button class="filter-btn" onclick="applyFilter('nonmetal', this)">No Metales</button>
+        </div>
+        <div id="elements-grid" class="periodic-grid"></div>
+    </div>
+
+    <div id="tab-3d" class="tab-content" style="padding: 0; height: 80vh; position: relative; overflow: hidden; background: #9b9b9b;">
+        <div id="container-3d" style="width: 100%; height: 100%;"></div>
+        <div id="menu-3d" style="position: absolute; bottom: 30px; width: 100%; text-align: center; z-index: 100;">
+            <button class="filter-btn" style="background: white; color: black;" onclick="transformLayout('table')">TABLA</button>
+            <button class="filter-btn" style="background: white; color: black;" onclick="transformLayout('sphere')">ESFERA</button>
+            <button class="filter-btn" style="background: white; color: black;" onclick="transformLayout('helix')">HÉLICE</button>
+            <button class="filter-btn" style="background: white; color: black;" onclick="transformLayout('grid')">GRID</button>
+        </div>
+    </div>
+</div>
+
+    <div id="tab-petro" class="tab-content">
+        <h2 style="color: var(--primary); border-bottom: 2px solid #eee; padding-bottom: 10px;">Derivados Petroquímicos</h2>
+        <table class="petro-table">
+            <thead>
+                <tr>
+                    <th>Producto Común</th>
+                    <th>Fórmula</th>
+                    <th>Elementos Presentes</th>
+                    <th>Uso Principal</th>
+                </tr>
+            </thead>
+            <tbody id="petro-list"></tbody>
+        </table>
+    </div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
